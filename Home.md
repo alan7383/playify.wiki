@@ -11,15 +11,15 @@ This project is open-source, which means anyone can host it, look at the code, a
 ### **For Users (Public Bot) ૮₍´｡• ᵕ •｡`₎ა**
 If you're using the publicly hosted version of Playify, you're in the right place! Here's what you need to get started:
 
-*   **[Commands List](https://github.com/alan7383/playify/wiki/Commands-List)**: See everything Playify can do!
-*   **[Troubleshooting](https://github.com/alan7383/playify/wiki/Troubleshooting)**: Having an issue? Check here for solutions.
+*   **[Commands List](Commands-List)**: See everything Playify can do!
+*   **[Troubleshooting](Troubleshooting)**: Having an issue? Check here for solutions.
 *   **Join our Discord!**: The best place for support is our official community server. Use the `/discord` command!
 
 ### **For Self-Hosters (DIY Bot) ୧(•̀ᗝ•́)૭**
 Want to run your own private version of Playify? That's awesome! We have a guide just for you.
 
-*   **[Self-Hosting Guide](https://github.com/alan7383/playify/wiki/Self-Hosting-Guide)**: A step-by-step tutorial to get your bot online.
-*   **[Contributing](https://github.com/alan7383/playify/wiki/Contributing)**: Want to help fix a bug or add a new feature? Read this first!
+*   **[Self-Hosting Guide](Self-Hosting-Guide)**: A step-by-step tutorial to get your bot online.
+*   **[Contributing](Contributing)**: Want to help fix a bug or add a new feature? Read this first!
 
 ---
 
@@ -34,8 +34,8 @@ Want to run your own private version of Playify? That's awesome! We have a guide
 
 ### **Wiki Pages (ﾉ^ヮ^)ﾉ*:･ﾟ✧**
 
-*   **[Home](https://github.com/alan7383/playify/wiki)** (You are here!)
-*   **[Commands List](https://github.com/alan7383/playify/wiki/Commands-List)**
-*   **[Self-Hosting Guide](https://github.com/alan7383/playify/wiki/Self-Hosting-Guide)**
-*   **[Troubleshooting](https://github.com/alan7383/playify/wiki/Troubleshooting)**
-*   **[Contributing](https://github.com/alan7383/playify/wiki/Contributing)**
+*   **[Home](Home)** (You are here!)
+*   **[Commands List](Commands-List)**
+*   **[Self-Hosting Guide](Self-Hosting-Guide)**
+*   **[Troubleshooting](Troubleshooting)**
+*   **[Contributing](Contributing)**
