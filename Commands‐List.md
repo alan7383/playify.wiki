@@ -11,10 +11,15 @@ Here is a complete list of all the slash commands you can use with Playify.
     *   **Usage**: `/play query:https://www.youtube.com/watch?v=dQw4w9WgXcQ` or `/play query:Never Gonna Give You Up`
     *   **Explanation**: This is the main command! You can give it a URL from a supported platform (Spotify, YouTube, etc.) or just type the name of a song to search for it.
 
-*   `/playnext <query>`
-    *   **Description**: Add a song to play next.
-    *   **Usage**: `/playnext query:Party Rock Anthem`
-    *   **Explanation**: Adds a song to the very top of the queue, so it will play right after the current song finishes.
+*   `/play-files <file1> [file2...]`
+    *   **Description**: Plays one or more uploaded audio or video files.
+    *   **Usage**: `/play-files file1:[YourAudio.mp3]`
+    *   **Explanation**: Allows you to directly upload and play local music or video files from your computer. You can upload up to 10 files at once!
+
+*   `/playnext <query_or_file>`
+    *   **Description**: Add a song or a local file to play next.
+    *   **Usage**: `/playnext query:Party Rock Anthem` or `/playnext file:[YourFile.mp3]`
+    *   **Explanation**: Adds a song (from a link/search) or a local file to the very top of the queue. It will play right after the current song finishes.
 
 *   `/pause`
     *   **Description**: Pause the current playback.
@@ -47,6 +52,10 @@ Here is a complete list of all the slash commands you can use with Playify.
 *   `/shuffle`
     *   **Description**: Shuffle the current queue.
     *   **Explanation**: Randomizes the order of all the songs in the queue.
+
+*   `/remove`
+    *   **Description**: Opens an interactive menu to remove songs from the queue.
+    *   **Explanation**: Shows a handy dropdown menu where you can select one or multiple songs to easily remove them from the queue.
 
 *   `/clearqueue`
     *   **Description**: Clear the current queue.
@@ -102,4 +111,4 @@ Here is a complete list of all the slash commands you can use with Playify.
 
 *   `/discord`
     *   **Description**: Get an invite to the official community and support server.
-    *   **Explanation**: Provides a button to join our Discord server for help and fun!
+    *   **Explanation**: Provides a button to join our Discord server for help and fun
