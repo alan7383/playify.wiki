@@ -11,6 +11,11 @@ Here is a complete list of all the slash commands you can use with Playify.
     *   **Usage**: `/play query:https://www.youtube.com/watch?v=dQw4w9WgXcQ` or `/play query:Never Gonna Give You Up`
     *   **Explanation**: This is the main command! You can give it a URL from a supported platform (Spotify, YouTube, etc.) or just type the name of a song to search for it.
 
+*   `/search <query>`
+    *   **Description**: Searches for a song and lets you choose from the top results.
+    *   **Usage**: `/search query:Bohemian Rhapsody`
+    *   **Explanation**: Instead of playing the first result automatically, this command lets you pick the exact song you want from a dropdown menu of the top 5 search results.
+
 *   `/play-files <file1> [file2...]`
     *   **Description**: Plays one or more uploaded audio or video files.
     *   **Usage**: `/play-files file1:[YourAudio.mp3]`
@@ -31,7 +36,7 @@ Here is a complete list of all the slash commands you can use with Playify.
 
 *   `/skip`
     *   **Description**: Skip to the next song.
-    *   **Explanation**: Votes to skip the current track and move to the next one in the queue.
+    *   **Explanation**: Skips the current track. If loop is enabled for the song, it will replay the song from the beginning instead of skipping.
 
 *   `/stop`
     *   **Description**: Stop playback and disconnect the bot.
@@ -111,4 +116,4 @@ Here is a complete list of all the slash commands you can use with Playify.
 
 *   `/discord`
     *   **Description**: Get an invite to the official community and support server.
-    *   **Explanation**: Provides a button to join our Discord server for help and fun
+    *   **Explanation**: Provides a button to join our Discord server for help and fun.
