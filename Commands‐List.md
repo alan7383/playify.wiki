@@ -1,9 +1,3 @@
-# Commands List ૮・ﻌ・ა
-
-Here is a complete list of all the slash commands you can use with Playify.
-
----
-
 ### **Music & Playback (♫♬)**
 
 *   `/play <query>`
@@ -38,13 +32,18 @@ Here is a complete list of all the slash commands you can use with Playify.
     *   **Description**: Skip to the next song.
     *   **Explanation**: Skips the current track. If loop is enabled for the song, it will replay the song from the beginning instead of skipping.
 
-*   `/stop`
-    *   **Description**: Stop playback and disconnect the bot.
-    *   **Explanation**: Clears the queue, stops the music, and makes the bot leave the voice channel.
+*   `/seek`
+    *   **Description**: Opens an interactive menu to seek, fast-forward, or rewind.
+    *   **Usage**: `/seek`
+    *   **Explanation**: Displays a control panel for the current song with a real-time progress bar. You can use the buttons to rewind ⏪, fast-forward ⏩, or jump to a specific time ✏️ (e.g., `1:23`).
 
 *   `/nowplaying`
     *   **Description**: Show the current song playing.
     *   **Explanation**: Displays information about the track that is currently playing.
+
+*   `/stop`
+    *   **Description**: Stop playback and disconnect the bot.
+    *   **Explanation**: Clears the queue, stops the music, and makes the bot leave the voice channel.
 
 ---
 
